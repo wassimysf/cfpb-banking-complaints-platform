@@ -8,9 +8,6 @@ from the CFPB API on a schedule, keeps every source byte in MinIO, validates and
 Apache Spark behind a quality gate, serves them through MongoDB and presents them in a Streamlit dashboard
 that states what the data can and cannot say. Everything runs with Docker Compose on one laptop.
 
-Course 020IABDM2 Big Data Frameworks (Dr. Yehia Taher), USJ Saint Joseph University of Beirut,
-project option 2 "Checking and savings accounts".
-
 ## Headline facts
 
 All data figures are from the runs of 2026-11-28 and 2026-11-29 on the real data; the file that holds each
