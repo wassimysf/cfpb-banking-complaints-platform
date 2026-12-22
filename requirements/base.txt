@@ -13,7 +13,7 @@ boto3==1.44.13
 APScheduler==3.11.3
 
 # Serving layer
-pymongo==4.20.2
+pymongo==4.20.3
 
 # Data handling (pandas 2.x on purpose: PySpark 4.0 predates pandas 3)
 pandas==2.3.3
