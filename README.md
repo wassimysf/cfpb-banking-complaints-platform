@@ -296,7 +296,7 @@ the first run.
 
 **Wassim Youssef** ([@wassimysf](https://github.com/wassimysf)). I designed and developed the whole platform:
 ingestion, Spark processing, the MongoDB layer, the analysis, the dashboard, the tests and the
-documentation. It was submitted as group coursework (Group 11) for the course named above.
+documentation. It was submitted as group coursework (Group 11) for a university Big Data course.
 
 ## Licence
 
